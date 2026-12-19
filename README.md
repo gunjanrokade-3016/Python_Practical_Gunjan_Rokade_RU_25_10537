@@ -14,6 +14,7 @@ The repository is organized into five units, covering Python fundamentals, colle
 Unit-wise Practical Programs
 
 Unit| Topic| Attempted Questions
+
 Unit 1| Python Fundamentals, Strings & Tuples| 1.1, 1.2
 Unit 2| Python Collections, Modules & Functions| 2.1, 2.2
 Unit 3| Object-Oriented Programming in Python| 3.1, 3.2
